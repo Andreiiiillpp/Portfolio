@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Andrei | Portfolio</Andrei>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Impact, sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      color: black;
+    }
+
+    header {
+      padding: 20px;
+      text-align: center;
+      background: #020617;
+      position: sticky;
+      top: 0;
+    }
+
+    header h1 {
+      font-size: 28px;
+      color: #3D0000;
+    }
+
+    nav a {
+      margin: 0 10px;
+      color: red;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .hero {
+      height: 90vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .hero h2 {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      color: #94a3b8;
+    }
+
+    .btn {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: #38bdf8;
+      color: black;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    footer {
+      padding: 20px;
+      text-align: center;
+      background: #020617;
+      font-size: 14px;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Your Name</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Hello, my name is Andrei! 👋</h2>
+  <p>A Creative Designer And a Future Developer </p>
+  <button class="btn" onclick="scrollToSection('projects')">View Projects</button>
+</section>
+
+<section id="about">
+  <h2>Layout Artist/Content Creator</h2>
+  <p>
+    I'm a newbie layout artist and is inspire to become a future developer!
+  </p>
+</section>
+
+<section id="projects">
+  <h2>My Projects</h2>
+  <div class="projects">
+
+    <div class="card">
+      <h3>Project 1</h3>
+      <p>Tarpaulin design project</p>
+    </div>
+
+    <div class="card">
+      <h3>Project 2</h3>
+      <p>Logo and branding</p>
+    </div>
+
+    <div class="card">
+      <h3>Project 3</h3>
+      <p>Custom jersey design</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <p>Email: costanteandrei@gmail.com</p>
+</section>
+
+<footer>
+  <p>© 2026 Andrei. All rights reserved.</p>
+</footer>
+
+<script>
+  function scrollToSection(id) {
+    document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+  }
+</script>
+
+</body>
+</html>
